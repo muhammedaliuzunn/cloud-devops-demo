@@ -1,5 +1,5 @@
 export function kontrol(sicaklik) {
- if (sicaklik > 8) {
+ if (sicaklik > 15) {
  return "Riskli";
  }
  return "Normal";
